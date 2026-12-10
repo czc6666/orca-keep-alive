@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2.5"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+    <!-- Stylized Orca fin / wave body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,64 C38,48 48,36 60,34 C56,43 57,50 64,54 C69,57 73,60 74,64 C66,61 58,61 50,64 C44,66 39,66 36,64 Z" />
+    <!-- Heartbeat / Keep-alive pulse line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M30,72 L42,72 L47,63 L53,79 L59,67 L64,72 L78,72" />
+    <!-- Live online indicator dot -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M74,35 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
